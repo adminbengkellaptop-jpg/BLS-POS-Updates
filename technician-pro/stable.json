@@ -1,0 +1,12 @@
+{
+  "appId": "com.bls.technicianpro",
+  "channel": "stable",
+  "version": "1.0.0",
+  "build": "2026.12",
+  "releaseUrl": "https://github.com/adminbengkellaptop-jpg/BLS-POS-Updates/tree/main/technician-pro",
+  "notes": [
+    "Perbaikan detail kasus servis, Express QC dan pergantian provider Cortex.",
+    "Cadangan mencakup proyek bitmap, saldo awal keuangan dan catatan BoardView.",
+    "Pemulihan data lokal memakai jurnal pemulihan dan pemeriksaan konflik."
+  ]
+}
